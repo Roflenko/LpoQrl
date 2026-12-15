@@ -38,6 +38,10 @@
 - **«0 Lpo.png»**: the geometry of the alphabet and auxiliary symbols.
 - **«An.ttf»**: a font with the required character geometry. Aligned to the pixel grid for 9pt at 96 DPI. There is also a monospaced version **«An1.ttf»** and a more conservative variant **«Run.ttf»**.
 
+## Help for a newbie:
+- [Toki-Ponid of Leporish](/LpoTokiPona/LpoTokiPona.pdf)
+- [Leporish in Tables](<1 Lpo tbli.pdf>)
+
 ## Windows reader:
 **«Lpo Vok.exe»**: works with the **«0 Lpo.txt»** file in the local directory and uses the installed **«An»** font. The source code is provided as a single file **«Lpo Vok.cpp»** in the **«tuli»** folder, WinAPI C++.
 
