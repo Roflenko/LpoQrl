@@ -1,5 +1,5 @@
-# 1. mk gds:
--- LpoDmon gi ws fo  Tra sul
+# 1. mk Âgds:
+-- LpoDmon gi ws fo Â Tra sul
 -> ol bia Pxk:
 1. lisa fx sx Omisa, faci
 2. bnsa fx sx Kana, bard
@@ -10,19 +10,19 @@
 7. pusa fx sx Ukira, manx
 8. koca fx sx Nsin, ipul
 9. musa fx sx Wmta, alq
-Œ. liza fx sx Ikami, pzl
-. bets fx sx Mrian, uqo
-. tri hum fx Agns, ang
+Å’. liza fx sx Ikami, pzl
+Å½. bets fx sx Mrian, uqo
+Â. tri hum fx Agns, ang
 -- LpoDmon gi wo fo iq Pxk
 . iq Pxk ebl ig ui 2 Tra hma fo xk
 . iq Pxk ebl ig f az Pxk wo
-. Pxk.iu ¬dob ig -> ofr LpoDmon wd Pxk.is wo
+. Pxk.iu Â¬dob ig -> ofr LpoDmon wd Pxk.is wo
 . LpoDmon wd Pxk.is wo
--> Pxk.i bia gdsi of Roz wo
+-> Pxk.i bia gdsi of ÂRoz wo
 
 
 # 2. nq wd wo
-af wd, f Roz wo vy my hao
+af wd, f ÂRoz wo vy my hao
 lmo ol Pxk tvo vy lom & ly okl
 no Roz.i rdi r.mk ol eg tgz
 zi sb my f wd ane
@@ -31,12 +31,12 @@ zi mk 2e wtl izo Mrian wo pt.i -< hy my vy sli rd&ji
 zi st wd orb fo 2wtl f opz -< kaj bw im
 zi na ane mk ksl :: RozKsl, g iku co du
 ail iku, Ikami mk 3qr.liz.i -< ci :: bor
-liz.i ¬oj dh -> Sofi mk im kswt.i
-Sofi fx ane BlkL ka 1e ras (Eng«Black Lizard»); af Lpo xz dv.d: BlkL bia Qrl
+liz.i Â¬oj dh -> Sofi mk im kswt.i
+Sofi fx ane BlkL ka 1e ras (EngÂ«Black LizardÂ»); af Lpo xz dv.d: BlkL bia Qrl
 Wmta fx 1e lu wtl Tslonix ot Tsla
-Mrian fx 2e rd wtl Koporis ot Eng«corpse»
-zvy iz gds.is la wo.i gi usk sve -> gds.i sb wd zvy
-Nsin fx wd zvy Mikus ot Eng«mystical meeting»
+Mrian fx 2e rd wtl Koporis ot EngÂ«corpseÂ»
+Âzvy iz gds.is la wo.i gi usk sve -> gds.i sb wd zvy
+Nsin fx wd zvy Mikus ot EngÂ«mystical meetingÂ»
 Mikus.u put na fy orb
 
 
@@ -51,7 +51,7 @@ Lian mk ork & tiq q bat
 Lian mk gbli fo bat ui ork
 Sofi mk hma & tiq q mnr
 Bqiko mk poni&pga&unro fo ig ui
-poni&pga&unro is huf.i ¬kn hld bol -> 
+poni&pga&unro is huf.i Â¬kn hld bol -> 
 Bqiko ask Mrian mk poni.e maj huf.i -> Mrian don
 Ukira mk fir juk vq cut cipi k az zu.i ->
 az gdsi ars Ukira mk hy juk es fir&opa ->
@@ -60,7 +60,7 @@ Ukira mk pauki&rouqi fo ig ub
 Nsin mk kt & tiq q sno & oho rouq.iu
 Ikami mk fain drak
 Ikami mk koboli fo ila ba drak
-Wmta mk gole, no az gdsi ¬dvo hy jb ->
+Wmta mk gole, no az gdsi Â¬dvo hy jb ->
 Wmta mk mus & tiq q vor toii
 Mrian mk vmp :: py st.d hic.ozm
 Mrian nr ksi & hlp az mk ji
