@@ -1,22 +1,42 @@
-﻿### Leporish Dictionary update 10.12.2026 (5963 lemmas)(N1: 03.12.25):
-//all materials: https://github.com/Roflenko/LpoFtl   ,
-// https://drive.google.com/drive/folders/1bAzzh8gHhv9JwHQLpxnrorTEpVuEgBOn?usp=drive_link
-//social: https://t.me/LpoFtl   https://vk.com/LpoFtl   //author: https://vk.com/agpucok
+﻿### Leporish Dictionary update 16.12.2026 (5974 lemmas)(N1: 03.12.25):
+• all materials:   github.com/Roflenko/LpoQrl
+• social:   t.me/LpoQrl   vk.com/LpoQrl   t.me/LpoQat
+• author:   vk.com/AgPucok
 
 ## description
--- Lpo (#Leporish / #Lporic / #Лепориш) = engineer language; goals:
+-- Lpo (#Leporish / #Leporic / #Лепориш) = brief language without homophones and homographs
+// made by engineer and bard leporids from Cherel planet, but perhaps useful to us too
+
+-- possible benefits:
 • compactness of writing: about 2 times shorter than English with same keyboard layout
 • each pronunciation have a surjection to a single spelling
+. there is pronunciation standard + newbie/marginal allophones
 • no homonims: none in dictionary + words are immutable as glyphs
 • simple dictionary work: seek words as they are
 • simple voice and song synthesis
 • compact 1-byte math in font
-// made by engineer and bard leporids from Cherel planet
+
+-- usage niches:
+• stenography with good recognition
+• compact schematography
+• compact engineering naming, for example in programming
+• potentially international language with centralized dictionary
+• lore and gaming community
+
+-- possible disadvantages as an international language:
+• uncommon reading: epentheses, reassignment of Latin, optional softness
+. it is consequence of readability of any letter cluster on English keyboard
+. specifically softening "я,ю,ё" to diversify vowels in combinations
+• low redundancy: a single letter error often changes the meaning
+. it is consequence of compactness
+• important to distinguish word boundaries (pauses/stresses) by ear
+. due to the compactness of words, the meaning is more difficult to understand when spaces are removed
+
 
 # [BASE] rules:
 -- letters (sorted: vowels›easy›hard):   // Ru trancription after «::»
 • a i u e o :: а и у э о   //vowels
-• x w y :: я ю ё   //iotized syllables
+• x w y :: я ю ё   //iotized syllables (includes consonant at start: "йа, йу, йё")
 • m p f :: м п ф   //labial
 • n t s l r :: н т с л р   //anterolingual (tongue near teeth)
 • k h :: к х   //rear-lingual
@@ -28,7 +48,7 @@
 "анимумэно, я, ю, ё, мапаф, нитис, лурук, хэшоч, боводо, загажа" //text-to-speech somewhere
 -- pauses between words are needed to distinguish words boundaries
 -- epenthesis: "э" (0.5..1 duration) pronounced after consonant, if no vowel next:
-"f=фэ", "ab=абэ", "tk=тэкэ";
+"f=фэ", "ab=абэ", "tk=тэкэ", "mx=мэя";
 -- "e" not before vowel, and after consonant counts as Ru"е==йэ" iotized syllable
 "me, les" & "m, ls" are different words!
 -- grammar:
@@ -52,7 +72,7 @@
 -- epenthesis is removed:
 • at 2+ letter word end, excluding voiced "b, v, d, z, g, j" endings:
 "tk=тэк, mh=мэх", but "ab=абэ, loj=ложэ"(voiced), but "f=фэ"(1 letter)
-• within consonant clusters, if sure in clarity:
+• (marginal) within consonant clusters, if sure in clarity:
 "p'ro, Em'ma, sn's | s'ns"  //«'» for no epenthesis
 -- palatalization (consonants softening):
 • "x, w, y" & "e"(?¬before vowel) after consonant palatalize it like in Ru:
@@ -190,7 +210,7 @@ j = jc == [z] (emphatic logical particle), after all, indeed, actually, you know
 ## prefix words = "dakl": affects only 1 word after + are independent at sentence end:
 of == [d] taken from it (inner taken), Genitive Case @ взятый от этого (внутренняя взятость), Родительный Падеж
 k = ke == [d] towards, toward at, to, Dative Case @ приближаясь к этому, Дательный Падеж, к
-ba == [d] by, via, with something @ при помощи, Творительный Падеж
+ba == [d] by, via, with something, passive voice @ при помощи, Творительный Падеж, пассивный залог
 ob == [d] about, around, Prepositional @ о (ком, чём), около, про, насчёт, Предложный Падеж   ^ o
 ou = "![]" == [d] drawing attention, Vocative Case, hey @ обращение внимания, Звательный Падеж, эй   ^ ei
 ky = "?[]" == [d] question(to be) @ ли, неужели, разве    ^ kve   // French etymology: "est-ce que"
@@ -265,6 +285,7 @@ pa == [l] in the past, back then, ago @ в прошлом, тогда   ^ roc
 ca = qqa == [l] now, presently, currently @ сейчас, ща, теперь, только что   ^ cas
 zy == [l] in the future, then, later @ в будущем, потом, позже   ^ fwq
 foc = foca = "fo ca" == [l] for now @ пока что   ^ iet
+oca = otca = "ot ca" == [л] henceforth, from now on @ отныне, впредь, с этого момента
 --
 bi = :: = -` == [l] be, am, is, are, was, have properties @ являться, является, " - ", " - это", быть, иметь свойства   ^ et, bia, bie, bu, vy, okz
 bia = "bi qa" == [l] become @ становиться, становление, ставать
@@ -276,7 +297,7 @@ vye = "pa bie" == [l] had become @ стал в прошлом
 sii = simi = "~ " == [l] similar to @ похожее на, подобен этому, как, походить на   ^ sim, ipo
 hv = hev = : == [l] have, contain, quantifier @ содержит, имеет иметь, имеющий, содержащий, содержать, квантификатор   ^ kosi, dudo, :<
 kosi = ":=" == [l] consist of, full listing @ состоит из, полное перечисление   ^ hv
-so = -> = › == [l] thus, so, logical then @ следует, следствие, поэтому, ну как, то   ^ zus, sle, imli
+so = -> = › == [l] thus, so, logical then, hence, therefore @ следует, следствие, следовательно, поэтому, ну как, то   ^ zus, sle, imli
 os = -< = ‹ == [l] cause, because, as @ ибо, потому что, благодаря, из-за, так как, ведь   ^ ka
 td = itd = ets = ... == [l] etc, and so on, and so forth @ и так далее, и тому подобное
 no = zto = zato == [l] however, but, 2nd contrary to the expectation in the 1st @ но, зато, тем не менее, а, однако, впрочем, 2е вопреки ожиданию в 1м 
@@ -536,12 +557,12 @@ hum = "hu u" == whom @ кого
 qum = "co u" == @ чего
 sx = "[A] [A] u" == self @ себя
 "du sx" == doing by ?self @ действуюет сам по себе, самостоятельно
-etu = "et u" == @ этого
+etu = "et u" = "sq u" == @ этого
 tou = "to u" == @ того
 etw = etiu = "eti u" == @ этих
 tow = toiu = "toi u" == @ тех
-olu = "ol u == @ (воздей. на) всех|всё 
-exu = "ex u" == @ кого угодно, всякого
+olu = "ol u" == @ (воздей. на) всех|всё 
+exu = "ex u" = "sc u" == @ кого угодно, всякого
 scu = somu = "sc u" == @ (воздей. на) что-то | кого-то
 hutu = "hut u" == @ кого-то, кого-нибудь
 qotu = "qot u" == @ (воздей. на) что-то
@@ -752,6 +773,7 @@ maq == match @ совпадать, совпадающий, совпадение 
 dua = akt = "du a" == act @ действие, действовать, действо, поступать, поступить   ^ akq, bz, iak, aty, dui
 dui = "du i" == actions @ действия
 dux = akx = aktx = "du ix" == activity @ деятельность, деятельный
+duib = "du ib" == feasibility @ осуществимость, выполнимость
 bha = biha = akq = aktq = "akt qa" == behavior, behave @ поведение, поведенческий, вести себя
 ati = akti = aktiv ==  active, activate, activation @ активный, активно, активировать, активация, актив
 atu = aktu == actual, actualy, current @ актуальность, актуальный, актуально, актуализировать, действующий, текущий, данный   ^ rlv
@@ -810,7 +832,7 @@ el == element, elementary @ элемент, элементарный
 eli = "el i" == elements @ элементы
 elm = elim == eliminate, elimination, liquidation @ устранять, устранить, ликвидация, ликвидировать, убрать, зачистить, зачистка
 efk = efek == effect, impact @ эффект, эффектный  ^ efx, aff
-efc = efx = efkx = "efk ix" == efficiency, effectiveness, efficient @ эффективность, эффективный, эффективно
+efc = efx = efkx = "efk ix" == efficiency, effectiveness, efficient @ эффективность, эффективный, эффективно, дельный, дельно
 eb = eks == former ex @ бывший прошлый, экс
 ezo == exo, exotic, exodus, external, outer @ внешний, экзотический, экзотика, наружный, наружность, уход, исход, экзо   ^ izu
 ezw == exclude @ исключить, исключать, исключение
@@ -916,6 +938,11 @@ anl = anlo = analo == analogue, analogy, similar @ аналог, аналоги�
 patt = paritt == parity @ паритет
 ptc = potc == potential @ потенциал, потенциальный
 furk == furcation, branching, to branch, branched @ фуркация, разветвление, разветвлять, разветвлённый   ^ fyk, brq
+tff == tradeoff @ компромисс между параметрами, трэйдоф
+jbo = jbok = "jb okl" == workaround @ обходное решение
+ecks = "ec ks" == edge case @ крайний случай, нестандартный случай
+flb = "zps ova" == fallback @ запасной вариант
+konn == contingency @ непредвиденное обстоятельство, резервный сценарий
 
 
 # directions
@@ -1066,7 +1093,7 @@ log == logarifm, logarithmic @ логарифм, логарифмический
 . log10 == decimal logarithm @ десятичный логарифм
 lne = "log Ei of num" == the natural logarithm (based on the Euler number) @ натуральный логарифм (по основанию числа Эйлера)
 ifi = ifin = "ni fin" == infinity @ бесконечность, бесконечный, бесконечно   ^ ety
-lm = lim == limit, restraint @ предел, ограничение, ограничен, ограничить, ограничивать, ограничивающий, лимит, лимитный, лимитировать   ^ bdr, ekm
+lm = lim == limit, restraint, confine @ предел, ограничение, ограничен, ограничить, ограничивать, ограничивающий, лимит, лимитный, лимитировать   ^ bdr, ekm
 ekm = eksd = sws == exceed, surpass @ превысить, превышать, превышающий   ^ lm
 dff = diff == derivative, fluxion @ производная   ^ apos, dfu
 "dff ot" = " '() " == derivative of @ производная от
@@ -1552,8 +1579,8 @@ lxt = lait = sve = svet == light @ свет, светлый, светить, с�
 lxf = lxfo = "trf lxt" == traffic light @ светофор, светофорный
 lwm = lwmin = lwmos == illuminate, illumination @ освещение, осветить, освещённый   ^ xrk
 bly = blys == glittering, glisten @ блеск, блестящий, блестеть   ^ six, blyk
-blyk = "bly ak" == spangle, sequin @ блёстка, цехин    ^ blyki
-blyki = "blyk i" == spangles @ блёстки, блестки
+blyk = "bly ak" == spangle, sequin @ блёстка, цехин    ^ glit
+glit = blyki = "blyk i" == glitter, spangles @ блёстки, блестки, блеск блёсток
 six = cain = "xrk bly" == shine @ сиять, сияющий, сияние   ^ bly
 zrq = zraq == transparent, limpid @ прозрачный, прозрачно
 flc == flash @ вспышка, вспыхивать   ^ flck
@@ -3215,7 +3242,7 @@ jmb = jimb = "jim ib" == pressure mechanism @ нажимная, нажимной
 jmk = jimk = "jim ak" == press device @ пресс, прессовать, спрессовывать  ^ jim
 sji = sjim == compress, squeeze, clench @ сжать, сжимать, сжатие, сжатый, ужать   ^ jim, isj
 isj = isji = "di sji == unclench @ разжать, разжимать, разжатие
-oyv == distort, distortion @ коверкать, коверкание, исковерканный, искажать, искажение, искажённый   ^ yv
+ikj = oyv == distort, distortion, garble @ искажение, исказить, искажать, искажённый, коверкать, коверкание, исковерканный   ^ yv
 plf = plaf == platform @ платформа, platform
 dup = dab == duplicate, dubbing, to duplicate, dubbed @ дубликат, дубляж, дублировать, дублирован, дубль   ^ kpi
 sor = trc = msr = musor = drxn == litter, rubbish, garbage, trash @ сорить, засорить, мусор, мусорить, мусорный   ^ sork, dsp
@@ -3316,12 +3343,12 @@ fodq = "fod aq" == folding, collapsible @ раскладной, раскладу
 tuk == tuck, thrust, slip, shove @ подгибать, подворачивать, подворот, подоткнуть, подвернуть, подогнуть, засовывать, засов, подсовывать, засунуть, 
 fwj == fusion, fused, fuse @ слияние, слиять, слитный, сплавлять   ^ syz
 frj = fraj = hrup == fragile, brittle @ хрупкий, хрупко
-liy == pour, shed @ лить, литьё, наливать, налив, налить, наливай, отливать, залить, заливать, вылить, выливать   ^ hyp, liyn
-liyk = "liy ak" == watering can, leica @ лейка
-liyn = liynx = "liy nx" == foundry @ литейная, литейный цех
+lih = liy == pour, shed @ лить, литьё, наливать, налив, налить, наливай, отливать, залить, заливать, вылить, выливать   ^ hyp, liyn
+lihk = liyk = "lih ak" == watering can, leica @ лейка
+lihn = liyn = liynx = "lih nx" == foundry @ литейная, литейный цех
 cpr = cpre == spray @ спрей, распылять, распылить, распыление, брызги, брызгать, брызга, разбрыгивать   ^ ers, cprk
 cprk = "cpr ak" == sprayer @ пульверизатор
-hyp = sipa == pour, strew @ сыпать, сыпаться, сыпучий, просыпать   ^ liy, yhl
+hyp = sipa == pour, strew @ сыпать, сыпаться, сыпучий, просыпать   ^ lih, yhl
 yhl = ryhl == loose, loosen @ рыхлый, разрыхлить, разрыхлять, рыхлость   ^ hyp
 flu = fluc == fluid flush @ смывать, смыв, смытие, промывать, промытие, спустить жидкость, жидкостный спуск
 tsa = tsap = grab == grab, seize, snatch @ хватать, схваченный, схватить, хватка, цапать, сцапать, урвать, конфискованный
@@ -4250,6 +4277,7 @@ bovr = "bov er" == archer, bowman @ лучник
 aro = arou == arrow @ стрела, стрелка, стрелять стрелами
 tti = teti == bowstring, draw a bowstring @ тетива, натягивать тетиву
 rba = arba = arbal = "krs bou" == crossbow @ арбалет
+aqa = paqa == sling @ праща
 aks == axe, ax @ топор   ^ caks, haqt
 caks = "cst aks" == poleax, poleaxe @ секира, топор на древке
 qop = slc == cut, hew, hack, slash @ рубить, рубленый, рубка   ^ mll, qopk, qops, pny
@@ -4406,6 +4434,7 @@ vxl == languid, sluggish, slack @ вялый, томный   ^ drxb, sof
 drxb == flaccid @ дряблый   ^ vxl
 szm = spzm = spazm == spasm, spasmatic @ спазм, спазматический, судорога, судорожный
 elom == fracture @ перелом, переломать, переломить
+tgo = tigo == vertigo @ головокружение
 
 
 # government
@@ -5297,6 +5326,7 @@ bsu = absu = "b sms" == absurd, absurdity, nonsense @ абсурд, абсурд
 alf == alphabet, alphabetic, alphabetical @ алфавит, алфавитный, азбука   ^ imum
 imum = animum == primer, ABC book @ букварь, азбука   ^ alf   //from alphabet "a, i, u, e, o, ..."
 fnt = font == type, font @ шрифт, гарнитура
+osod == prosody, the musical part of speech @ просодия, музыкальная часть речи
 
 -- parts of speech:
 nim = lma = lmm = lem = "rut vd" == lemma, root-word @ лемма, корень-слово
@@ -5333,7 +5363,7 @@ lst = list = spis == list @ список, перечислить, перечис
 epz = epnz == epenthesis @ эпентеза, эпентезис
 slg = slog == syllable @ слог
 abug == abugida @ абугида
-mofm = "vd mof" == morpheme @ морфема
+mofm = "vd mof" == morpheme @ морфема, минимальная семантическая часть слова
 
 -- semantics (meanings of words):
 sman == semantic(word meaning), semantics @ семантика (значение слов), семантический, 
@@ -5425,7 +5455,7 @@ btr = vlei = "vl ei" == better @ лучше
 bst = best = "vl eq" == best @ лучший
 imp = "du btr" == improve, enhance, improvement, enhancement @ улучшить, улучшать, улучшение, усовершествовать усовершенствование   ^ rfa, uhu
 mta = meta == most effective tactic aviable @ мета, лучшее известное   ^ vl
-sax = sph = usph == succes @ успех, успешно, успешный, успешность   ^ pb, rkd
+sax = sph = usph == succes @ успех, успешно, успешный, успешность, суметь   ^ pb, rkd
 rkd = "top sax" == the highest success, record-breaking @ рекорд, рекордный, наивысший успех
 bw = bwti == beauty, beautiful, handsome @ красивый, красота, красиво
 ho = hoq = hoc == want, desire, desirable @ хотеть, желание, желаемый, желательно, желать, хочет   ^ nid
@@ -5617,7 +5647,7 @@ mla = mlah == melancholy, melancholia, blues @ меланхолия, мелан�
 raf = grub == rough, rude, gross @ грубо, грубый, грубость
 sso = ssor = dikord == discord, contention, strife, quarreled, quarrel @ ссора, ссориться, поссорились, распря, повздорить
 sfr = safr == suffer, suffering, heartache @ страдание, страдать, страдающий
-dur = baka = durk = durak = idy = idio = idiot = balbs = bolva = bolvan = tvat = balda = "ili aq" == fool, baka, twit, dunce, stupid, twat @ бака, дурак, идиот, дурачливый, идиотический, дурачиться, баловаться, придурок, тупица, болван, выделываться, балда   ^ dura, dmb, durx
+dur = baka = durk = durak = idy = idio = idiot = balbs = bolva = bolvan = tvat = balda = "ili aq" == fool, baka, twit, dunce, stupid, twat @ бака, дурак, идиот, дурачливый, идиотический, дурачиться, баловаться, придурок, тупица, болван, выделываться, балда, дурацкий   ^ dura, dmb, durx
 dura = "dur sa" == stupid female @ дура
 durn = durx = "dur nx" == madhouse @ дурка, сумасшедший дом
 kad == boor, cad, lout, twerp @ хам, хамский, хамить, невежа, невежественный, грубиян, грубить
@@ -5647,7 +5677,8 @@ dis = disa == disappointe, disappointed @ разочарован, разочар
 isg = isga == disgust @ отвращение, отвратительный, отратительно
 gad = gado = gadk == filth, bastard, disgusting @ гадость, гадостный, гадкий, гадко, гадить, поганый, погань, поганище, поганить   ^ fu
 dwm == doom @ обречён, обречённый, обрекать, обречено, обречённо
-muq = muki = torm == torment, torture, excruciate @ мука, муки, мучить, мучительно, терзать, пытать
+muq = muki = torm == torment, torture, excruciate @ мука, муки, мучить, мучительно, терзать, пытать   ^ muqk
+muqk = "muq ek" == martyr @ мученик, страдалец
 kov = trus == coward, poltroon, craven @ трус, трусливый, трусливо   ^ bzdr, ssak
 tln = tlen == vanity, futility, decay, transience @ тлен, тленный, тление, тщетность, тщетный   ^ gni, tlt
 dyt = dyrt = grxz == dirt, dirty @ грязь, грязный, пачкать, пачкаться, запачкать   ^ kln, olw, ils
@@ -5698,7 +5729,7 @@ izi == easy @ лёгкий (простой для выполнения), про�
 taf == tough, difficult, difficulty @ трудно, трудный, трудность, сложность (выполнения), сложный, сложно, усложнять, затруднять, затруднение, затруднен   ^ qlj, plk
 jy = ard = hard == hard @ жёстко, жёсткий, тяжело для выполнения
 izc = izoc == ingenuity, sophisticated, elaborateness, perversity @ изощрённый, изощрённо, изощрить, изощриться
-yv = pyv == perversion @ извращение, извращать, извращённый, извращено   ^ yvq, yx, oyv
+yv = pyv == perversion @ извращение, извращать, извращённый, извращено   ^ yvq, yx, ikj
 yvq = yvt= pyvt = "yv aq" == pervert @ извращенец
 iro = ironi == irony @ ирония, ироничный, иронизировать
 jj == eager, impatient, petulant @ жаждущий, нетерпеливый   ^ jaj
@@ -6800,19 +6831,19 @@ tridom = "tri dom"== tree house @ древесный дом
 -- Lpo [285 glf]:
 . Orz Zf h Sol pa agu vq ws eq, v tvr kam wkw e f vom plc
 . zi sog d co un hu 1e sax ars tvr pts qs plc bu kut ws ei qm az
-. zy Orz Zf dut jy ka kn, no mo dut so mo uz tvr okw f plc; h f la Orz Zf ff tw
+. zy Orz Zf dut jy ka kn, no mo dut so mo uz tvr wkw f plc; h f la Orz Zf ff tw
 . zy Sol vom six, h imi tvr pts qs plc
 . h so Orz Zf mz d nfs co Sol vy ws eq of 2
 -- camelCase Lpo [208 glf]:
 . OrzZf&Sol.paAguVqWsEq,vTvrKamWkwEFVomPlc
 . ziSogDCoUnHu.1eSaxArsTvrPtsQsPlcBuKutWsEiQmAz
-. zy.OrzZf.dutJyKaKn,noMoDutSoMoUzTvrOkwFPlc;&fLa.OrzZf.ffTw
+. zy.OrzZf.dutJyKaKn,noMoDutSoMoUzTvrWkwFPlc;&fLa.OrzZf.ffTw
 . zy.Sol.vomSix,&imiTvrPtsQsPlc
 . &so.OrzZf.mzDNfsCo.Sol.vyWsEqOf2
 -- Lpo pronounce in Russian:
 . Орэзэ Зэф хэ Сол па агу вэч юс эч, вэ тэвэр кам юкю э фэ вом пэлэш
 . зи согэ дэ шо ун ху ун э сая арэс тэвэр пэтэс чэс пэлэш бу кут юс эй чэм азэ
-. зё Орэзэ Зэф дут жэё ка кэн, но мо дут со мо узэ тэвэр окю фэ пэлэш; хэ фэ ла Орэзэ Зэф фэф тю
+. зё Орэзэ Зэф дут жэё ка кэн, но мо дут со мо узэ тэвэр юкю фэ пэлэш; хэ фэ ла Орэзэ Зэф фэф тю
 . зё Сол вом сия, хэ ими тэвэр пэтэс чэс пэлэш
 . хэ со Орэзэ Зэф мэзэ дэ нэфэс шо Сол вё юс эч оф ту
 -- Lpo ln azmo [341 glf]:
