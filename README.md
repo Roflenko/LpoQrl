@@ -26,7 +26,6 @@
 ## possible disadvantages as an international language:
 - uncommon reading: epentheses, reassignment of Latin, optional softness
 . it is consequence of readability of any letter cluster on English keyboard
-. specifically softening "я,ю,ё" to diversify vowels in combinations
 - low redundancy: a single letter error often changes the meaning
 . it is consequence of compactness
 - important to distinguish word boundaries (pauses/stresses) by ear
