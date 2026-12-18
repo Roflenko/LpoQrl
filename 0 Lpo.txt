@@ -1,4 +1,4 @@
-### Leporish Dictionary update 16.12.2026 (5974 lemmas)(N1: 03.12.25):
+### Leporish Dictionary update 18.12.2026 (5974 lemmas)(N1: 03.12.25):
 • all materials:   github.com/Roflenko/LpoQrl
 • social:   t.me/LpoQrl   vk.com/LpoQrl   t.me/LpoQat
 • author:   vk.com/AgPucok
@@ -26,7 +26,6 @@
 -- possible disadvantages as an international language:
 • uncommon reading: epentheses, reassignment of Latin, optional softness
 . it is consequence of readability of any letter cluster on English keyboard
-. specifically softening "я,ю,ё" to diversify vowels in combinations
 • low redundancy: a single letter error often changes the meaning
 . it is consequence of compactness
 • important to distinguish word boundaries (pauses/stresses) by ear
@@ -102,12 +101,18 @@
 
 # [DEVELOPERS] rules:
 -- how words are added to the dictionary:
+* phonetic transliteration with Leporish letters (including epenthesis) is used for word donation
 * shortening a new word or its variants
 * high-frequency words needs to be 3 symbols max in main (leftest) form, you may add nice longer allomorph
 // checking Ru and Eng here: https://books.google.com/ngrams/ ~>0.001% (~5000 most frequent)
 . trying to assign meanings to all 2-letter words
-* if combination occupied: change letters or give new combination to the old word (beta unstable)
-* if not sure which combination better: give 2..4 -> may take away later
+. may make words that seem contextually frequent shorter
+* if combination occupied: change letters
+. (beta unstable) поменяй местами со старым словом, для которого комбинация менее удачна
+. базовые приёмы: удаление согласных -> удаление гласных -> замена гласных на смягчающие «x,w,y,e» -> добавление букв
+. дополнительный приём: этимология склейкой шортката из слов Лепориша
+* желательно добавлять определение слова из других слов Лпо в слоте составного алломорфа
+* if not sure which combination better: leave up to 3 options -> may take away later
 * no homonyms if word starts with lowercase letter  !   !   !   !   !
 * affixes are as words as others, not homonymous to other words
 * if we want 2 words together as one -> make separate word in the dictionary
@@ -169,9 +174,9 @@ ic == [z] big one, enlarger @ увеличитель   ^ ici
 ici = "ic i" == [z] (plural)
 ik == [z] small one, diminutive @ уменьшитель, ласкательное  ^ qan, iki
 iki = "ik i" == [z] (plural)
-qan == [z] affectionate form @ ласковая форма   ^ sma, ik //Jp etymology
+qan == [z] affectionate form @ ласковая форма   ^ sma, ik, sa //Jp etymology
 . concatenate «q», if there is no conflict with other lemmas
-sma = sama == [z] respectful form @ уважительная форма   ^ qan, sr, mf //Jp etymology
+sma = sama == [z] respectful form @ уважительная форма   ^ qan, sr, mf, ov //Jp etymology
 er == [z] the performer who does it, the profession, the follower of the teaching @ исполнитель который это делает, профессия, последователь учения   ^ eri
 . concatenate «r», if there is no conflict with other lemmas
 eri = "er i" == [z] (plural)
@@ -180,10 +185,10 @@ ak == [z] the object that does this @ объект, который это делает   ^ aki
 aki = "ak i" == [z] (plural)
 ek == [z] the object|subject that the action is directed at @ объект|субъект, на который действие направлено   ^ eki
 eki = "ek i" == [z] (plural)
-sa == [z] feminitive, turns into a female @ феминитив, превращает в женщину   ^ gl, sae
+sa == [z] feminitive, turns into a female @ феминитив, превращает в женщину, ласковый оттенок неодушевлённому предмету   ^ gl, sae
 . concatenate «a», if there is no conflict with other lemmas
 sae = "sa i" == [z] (plural) feminitive @ множественный феминитив
-ov == [z] masculinitive, turns into a male @ маскулинитив, превращает в мужчину   ^ mn, ovi
+ov == [z] masculinitive, turns into a male @ маскулинитив, превращает в мужчину, уважительный оттенок неодушевлённому предмету   ^ mn, ovi, sma
 ovi = "ov i" == [z] (plural) masculinitive @ множественный маскулинитив
 yn == [z] child of this @ инфанитив, ребёнок этого, детёныш   ^ kid, yni
 yni = "yn i" == [z] (plural) children of this @ дети этого
@@ -870,9 +875,9 @@ tag = teg = "kls lbl" == tag @ тег, теговый, метка классификации
 wkl = "wd kls er" == classmate @ одноклассный, одноклассник, одногруппник   ^ wkla
 wkla = "wkl sa" == female classmate @ одноклассница, одногруппница
 rnk = rank = reit == ranking, rank @ рейтинг, рейтинговый   ^ ttl
-rpi = bis == repeat, repetition, reiterative, encore, recurring @ повтор, повторять, повторить, репетиция, повторение, повторяющийся, твердить   ^ itr, eg
-itr = "rpi ek" == iteration @ итерация, итерационный, итерировать
-eg = egn = ege = egen = snov = "rpi o" == again @ снова, заново, опять
+bis = rpit == repeat, repetition, reiterative, encore, recurring @ повтор, повторять, повторить, репетиция, повторение, повторяющийся, твердить   ^ itr, eg
+itr = "bis ek" == iteration @ итерация, итерационный, итерировать
+eg = egn = ege = egen = snov = "bis o" == again @ снова, заново, опять
 pt = part == part @ часть, частичный   ^ pti
 pti = "pt i" == parts @ части
 fh = ful == full, completely @ полный, безраздельно, полно, полностью, совершенно, полнить, наполнять, наполнить
@@ -3351,7 +3356,7 @@ cprk = "cpr ak" == sprayer @ пульверизатор
 hyp = sipa == pour, strew @ сыпать, сыпаться, сыпучий, просыпать   ^ lih, yhl
 yhl = ryhl == loose, loosen @ рыхлый, разрыхлить, разрыхлять, рыхлость   ^ hyp
 flu = fluc == fluid flush @ смывать, смыв, смытие, промывать, промытие, спустить жидкость, жидкостный спуск
-tsa = tsap = grab == grab, seize, snatch @ хватать, схваченный, схватить, хватка, цапать, сцапать, урвать, конфискованный
+tsa = tsap = grab == grab, seize, snatch @ хватать, хват, схваченный, схватить, хватка, цапать, сцапать, урвать, конфискованный
 crx = ckrx = skrq == scratch, scrape @ царапать, поцарапать, царапина, шкрябать, скрести   ^ skq, qc
 tss = tsis == tank, cistern @ цистерна, бак чан
 qx = tsp == chain @ цепь, цепной   ^ tsq
@@ -3763,7 +3768,7 @@ sox == soy @ соевый, соя
 butr = buter == sandwich @ бутер, бутерброд, сэндвич
 piza == pizza @ пицца
 jvq = jvaq = bubgum == жевачка @ chewing gum, cud, bubblegum   ^ gum
-blin = mlin == thin pancake, slapjack, flapjack @ блин, лепёшка
+blin = mlin == thin pancake, slapjack, flapjack @ блин, лепёшка, блинчик
 olad == fritters, drop scones, thick pancake @ оладья, оладьи
 salo = "tvy fau ft" == lard, salo, solid animal fat @ сало, сальный, лярд, твёрдый животный жир
 qiz == cheese @ сыр, сырный
@@ -3819,7 +3824,7 @@ tftl = teftl == rissole @ тефтелина, тефтеля
 bkon = bekon == bacon @ бекон
 
 -- types of food, cooking methods:
-kk = kuk == cook, culinary, cooking @ готовить (еду), кулинария, кулинарный   ^ kukr
+kk = kuk == cook, culinary, cooking @ готовить (еду), приготовить, кулинария, кулинарный   ^ kukr
 kkr = kukr = kiqr = "kuk er" = "kiq er" == cook, kitchener @ повар
 bari = baris == barista @ бариста
 ph = pek = beik == bake @ печь, выпекать, запекать, печёный, запечёный
@@ -4659,7 +4664,8 @@ rzw = rzwm = rzwme == resume @ резюме
 sgn = sign == signature, sign, caption, signed @ подпись (документа), подписанный, подписать, роспись   ^ zna, sab
 wsk = krib == абонемент, subscribe @ подписка (на контент), подписаться, подписан   ^ wskr
 wskr = "wsk er" == subscriber @ подписчик, абонент
-rp = rpo == report @ отчёт, отчитывать, отчитывать, отчётный, отчитать, доклад, доложить, рапорт, рапортовать
+rp = rpo == report @ отчёт, отчитывать, отчитывать, отчётный, отчитать, доклад, доложить, рапорт, рапортовать   ^ rpi
+rpi = "rp i" == reports @ отчёты 
 rpu = repu == reputation @ репутация, репутационный
 sda = sdav == hand over, hand in @ сдавать (докум), сдача, сдать, подавать, подать   ^ dko
 akc == stock, promotional @ акция, акционный, акционерный
